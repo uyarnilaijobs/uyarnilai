@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uyarnilai Jobs - Find Your Dream Job</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo-section">
+                <img src="logo.png" alt="Uyarnilai Jobs Logo" class="logo">
+                <h1 class="company-name">Uyarnilai Jobs</h1>
+            </div>
+            <p class="tagline">Your Gateway to Career Opportunities</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search by Job ID, Role, or Company..." 
+                    class="search-input"
+                >
+                <button id="clearSearch" class="clear-btn" style="display: none;">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Loading Indicator -->
+        <div id="loadingIndicator" class="loading">
+            <div class="spinner"></div>
+            <p>Loading job opportunities...</p>
+        </div>
+
+        <!-- Jobs Table Section -->
+        <div class="table-section">
+            <div class="table-header">
+                <h2>Available Positions</h2>
+                <span id="jobCount" class="job-count">0 jobs found</span>
+            </div>
+            
+            <div class="table-container">
+                <table id="jobsTable" class="jobs-table">
+                    <thead>
+                        <tr>
+                            <th>Job ID</th>
+                            <th>Role</th>
+                            <th>Company</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="jobsTableBody">
+                        <!-- Job rows will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No jobs found</h3>
+                <p>Try adjusting your search criteria or check back later for new opportunities.</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Uyarnilai Jobs. Connecting talent with opportunities.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
